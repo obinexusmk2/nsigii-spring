@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsigii-spring"
+version = "0.1.0"
+description = "NSIGII Spring Physics Verifier — nonlinear spring model for intent integrity"
+authors = [{name = "Nnamdi Michael Okpala", email = "okpalan@protonmail.com"}]
+license = {text = "OBINexus Sovereign License 1.0"}
+
+requires-python = ">=3.10"
+dependencies = ["nsigii-core>=0.1.0"]
+keywords = ["nsigii", "obinexus", "iot", "human-rights", "trilateral", "polycall"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Human Machine Interfaces",
+    "License :: Other/Proprietary License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage   = "https://github.com/obinexusmk2/nsigii-spring"
+Repository = "https://github.com/obinexusmk2/nsigii-spring"
+Issues     = "https://github.com/obinexusmk2/nsigii-spring/issues"
+"OBINexus" = "https://github.com/obinexusmk2"
+
+[tool.setuptools.packages.find]
+where   = ["."]
+include = ["nsigii_spring*"]
